@@ -1,0 +1,26 @@
+{
+  "name": "Xl-skills-market",
+  "owner": {
+    "name": "小礼",
+    "email": "xiaolimc@foxmail.com",
+    "website": "https://www.xiaoli.team"
+  },
+  "plugins": [
+    {
+      "name": "general-cs-learning-coach",
+      "source": {
+        "source": "git",
+        "url": "https://github.com/xiaoliei/XL-Skills-Market.git",
+        "ref": "main",
+        "path": "skills/general-cs-learning-coach"
+      },
+      "description": "通用计算机科学学习教练，支持单主题 30 分钟学习循环、跨会话进度追踪与基于证据的个性化教学。",
+      "version": "1.0.0",
+      "author": {
+        "name": "小礼",
+        "email": "xiaolimc@foxmail.com",
+        "website": "https://www.xiaoli.team"
+      }
+    }
+  ]
+}
